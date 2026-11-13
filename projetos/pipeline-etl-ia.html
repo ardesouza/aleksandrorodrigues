@@ -1,0 +1,744 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pipeline ETL com Python e IA | Aleksandro Rodrigues</title>
+
+    <meta
+        name="description"
+        content="Projeto de automação ETL com Python, IA generativa, integração de API REST e envio automatizado de e-mails, desenvolvido por Aleksandro Rodrigues."
+    >
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">
+            AR<span>.</span>
+        </div>
+
+        <div class="menu-toggle">☰</div>
+
+        <ul>
+            <li><a href="../index.html#inicio">Início</a></li>
+            <li><a href="../index.html#sobre">Sobre</a></li>
+            <li><a href="../index.html#habilidades">Habilidades</a></li>
+            <li><a href="../index.html#projetos">Projetos</a></li>
+            <li><a href="../index.html#formacao">Formação</a></li>
+            <li><a href="../index.html#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- =========================================
+         APRESENTAÇÃO
+    ========================================== -->
+
+    <section class="project-detail-hero">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <small>PYTHON · ETL · INTELIGÊNCIA ARTIFICIAL</small>
+
+                <h1>Pipeline ETL com Python e IA Generativa</h1>
+
+                <p>
+                    Automação de processos de dados utilizando Python,
+                    integração de APIs e Inteligência Artificial Generativa
+                    para enriquecimento de informações e comunicação
+                    automatizada com clientes.
+                </p>
+
+                <p>
+                    O projeto demonstra a construção de um pipeline ETL
+                    (Extract, Transform, Load), responsável por extrair
+                    dados de uma base CSV, consultar informações por meio
+                    de uma API REST, gerar mensagens personalizadas com
+                    inteligência artificial e realizar a persistência
+                    dos dados e o envio de e-mails.
+                </p>
+
+                <p>
+                    A solução também implementa controle de campanhas,
+                    prevenção de registros duplicados, logs de execução
+                    e testes automatizados, contemplando diferentes
+                    etapas de um processo de integração e automação.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>ETL</span>
+                    <span>IA Generativa</span>
+                    <span>API REST</span>
+                    <span>Automação</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         OBJETIVO DO PROJETO
+    ========================================== -->
+
+    <section class="website-demo">
+
+        <div class="container">
+
+            <div class="demo-header">
+
+                <small>VISÃO GERAL · OBJETIVO</small>
+
+                <h2>Sobre o projeto</h2>
+
+                <p>
+                    A proposta consiste em simular um processo de
+                    relacionamento com clientes, utilizando dados
+                    previamente cadastrados para gerar comunicações
+                    personalizadas de acordo com o perfil e os objetivos
+                    de cada pessoa.
+                </p>
+
+                <p>
+                    A partir de uma base de dados em CSV, o pipeline
+                    identifica os usuários, consulta seus registros
+                    na API, verifica se já participaram de determinada
+                    campanha e encaminha somente os registros pendentes
+                    para o processamento com inteligência artificial.
+                </p>
+
+                <p>
+                    Após a geração das mensagens, os dados são
+                    atualizados na API e as comunicações são encaminhadas
+                    por e-mail, respeitando as informações disponíveis
+                    para cada usuário.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         ARQUITETURA ETL
+    ========================================== -->
+
+    <section class="website-demo">
+
+        <div class="container">
+
+            <div class="demo-header">
+
+                <small>ARQUITETURA · FLUXO DE DADOS</small>
+
+                <h2>Como funciona o pipeline</h2>
+
+                <p>
+                    O processo foi organizado em cinco etapas,
+                    separando as responsabilidades de extração,
+                    transformação, geração de conteúdo, persistência
+                    e comunicação.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+                <div class="skill">
+
+                    <h3>01. Extract</h3>
+
+                    <p>
+                        Leitura e extração dos dados dos usuários
+                        armazenados em arquivo CSV, utilizando
+                        a biblioteca Pandas.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>02. Transform</h3>
+
+                    <p>
+                        Consulta à API REST, validação dos registros
+                        e identificação dos usuários que ainda não
+                        participaram da campanha.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>03. Inteligência Artificial</h3>
+
+                    <p>
+                        Geração de mensagens personalizadas por meio
+                        de um modelo de IA generativa, considerando
+                        o perfil e os objetivos de cada usuário.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>04. Load</h3>
+
+                    <p>
+                        Persistência das mensagens geradas na API,
+                        atualização dos registros e controle
+                        de campanhas processadas.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>05. E-mail</h3>
+
+                    <p>
+                        Envio automatizado das mensagens utilizando
+                        o serviço SMTP do Gmail, com tratamento
+                        de falhas e registros de execução.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         IMPLEMENTAÇÃO
+    ========================================== -->
+
+    <section class="website-demo">
+
+        <div class="container">
+
+            <div class="demo-header">
+
+                <small>DESENVOLVIMENTO · INTEGRAÇÕES</small>
+
+                <h2>Implementação técnica</h2>
+
+                <p>
+                    A solução foi desenvolvida em Python, com
+                    organização modular para separar as
+                    responsabilidades de cada etapa do processo.
+                </p>
+
+            </div>
+
+
+            <div class="demo-header">
+
+                <h2>Extração e transformação dos dados</h2>
+
+                <p>
+                    A extração utiliza Pandas para leitura e
+                    tratamento dos registros armazenados em CSV.
+                    Na etapa seguinte, o processo realiza consultas
+                    à API para obter os dados atualizados dos usuários.
+                </p>
+
+                <p>
+                    Antes de iniciar a geração das mensagens,
+                    é realizada uma validação das campanhas já
+                    processadas, evitando o processamento
+                    desnecessário de registros.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Requests</span>
+                    <span>Validação de dados</span>
+                </div>
+
+            </div>
+
+
+            <div class="demo-header">
+
+                <h2>Inteligência Artificial Generativa</h2>
+
+                <p>
+                    A integração com a API da Groq permite utilizar
+                    um modelo de linguagem para gerar mensagens
+                    personalizadas com base nas informações
+                    de cada usuário.
+                </p>
+
+                <p>
+                    As instruções enviadas ao modelo consideram
+                    características e objetivos individuais,
+                    buscando produzir conteúdos educativos
+                    relacionados à organização financeira.
+                </p>
+
+                <p>
+                    O processamento foi estruturado para gerar
+                    mensagens individuais, mantendo os dados
+                    organizados para as etapas posteriores.
+                </p>
+
+                <div class="project-tags">
+                    <span>IA Generativa</span>
+                    <span>Groq API</span>
+                    <span>Engenharia de Prompt</span>
+                    <span>Personalização</span>
+                </div>
+
+            </div>
+
+
+            <div class="demo-header">
+
+                <h2>API REST e persistência dos dados</h2>
+
+                <p>
+                    Foi desenvolvida uma API utilizando FastAPI
+                    para disponibilizar consultas e operações
+                    de atualização dos registros dos usuários.
+                </p>
+
+                <p>
+                    Os dados são persistidos em arquivo JSON,
+                    permitindo consultar informações, atualizar
+                    mensagens e registrar as campanhas já
+                    processadas.
+                </p>
+
+                <p>
+                    Essa integração permite separar o processamento
+                    ETL da camada responsável pelo armazenamento
+                    e disponibilização dos dados.
+                </p>
+
+                <div class="project-tags">
+                    <span>FastAPI</span>
+                    <span>API REST</span>
+                    <span>JSON</span>
+                    <span>Persistência</span>
+                </div>
+
+            </div>
+
+
+            <div class="demo-header">
+
+                <h2>Automação do envio de e-mails</h2>
+
+                <p>
+                    Após a atualização dos registros na API,
+                    o pipeline executa o envio das mensagens
+                    por meio do protocolo SMTP do Gmail.
+                </p>
+
+                <p>
+                    O processo considera o endereço de e-mail
+                    disponível para cada usuário e realiza
+                    o tratamento de registros sem endereço
+                    cadastrado, além de registrar sucessos
+                    e falhas durante a execução.
+                </p>
+
+                <div class="project-tags">
+                    <span>Gmail SMTP</span>
+                    <span>Automação</span>
+                    <span>Python</span>
+                    <span>Tratamento de erros</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CONTROLE E CONFIABILIDADE
+    ========================================== -->
+
+    <section class="website-demo">
+
+        <div class="container">
+
+            <div class="demo-header">
+
+                <small>CONFIABILIDADE · CONTROLE DE PROCESSAMENTO</small>
+
+                <h2>Controle de campanhas e prevenção de duplicidades</h2>
+
+                <p>
+                    Um dos recursos implementados foi o controle
+                    de idempotência por campanha. Cada usuário
+                    possui o registro das campanhas já processadas,
+                    permitindo identificar se determinada
+                    comunicação já foi realizada.
+                </p>
+
+                <p>
+                    Antes de gerar novas mensagens, o pipeline
+                    consulta essas informações e ignora os
+                    usuários que já participaram da campanha.
+                </p>
+
+                <p>
+                    Dessa forma, uma nova execução com o mesmo
+                    identificador de campanha não gera novamente
+                    as mensagens nem repete o envio das comunicações
+                    já processadas.
+                </p>
+
+                <div class="project-tags">
+                    <span>Idempotência</span>
+                    <span>Controle de campanhas</span>
+                    <span>Prevenção de duplicidades</span>
+                    <span>Logs</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         TESTES E VALIDAÇÃO
+    ========================================== -->
+
+    <section class="website-demo">
+
+        <div class="container">
+
+            <div class="demo-header">
+
+                <small>QUALIDADE · TESTES AUTOMATIZADOS</small>
+
+                <h2>Testes e validação</h2>
+
+                <p>
+                    Para verificar o funcionamento das principais
+                    funcionalidades, foram implementados testes
+                    automatizados utilizando Pytest.
+                </p>
+
+                <p>
+                    Os testes contemplam operações de extração,
+                    transformação e persistência dos dados,
+                    incluindo cenários relacionados ao controle
+                    de campanhas.
+                </p>
+
+                <p>
+                    Na validação final do projeto, foram executados
+                    12 testes automatizados, todos concluídos
+                    com sucesso.
+                </p>
+
+                <div class="project-tags">
+                    <span>Pytest</span>
+                    <span>Testes automatizados</span>
+                    <span>Validação</span>
+                    <span>Qualidade de código</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         TECNOLOGIAS
+    ========================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <small>TECNOLOGIAS E FERRAMENTAS</small>
+
+                <h2>Recursos utilizados</h2>
+
+                <p>
+                    Principais tecnologias e ferramentas
+                    utilizadas na construção e integração
+                    dos componentes do projeto.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+                <div class="skill">
+
+                    <h3>Python</h3>
+
+                    <p>
+                        Linguagem utilizada para estruturar
+                        o pipeline e implementar as etapas
+                        de processamento e automação.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>Pandas</h3>
+
+                    <p>
+                        Extração, leitura e manipulação
+                        dos dados armazenados em arquivos CSV.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>FastAPI</h3>
+
+                    <p>
+                        Desenvolvimento de API REST para
+                        consulta, atualização e disponibilização
+                        dos dados dos usuários.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>Groq API</h3>
+
+                    <p>
+                        Integração com modelo de linguagem
+                        para geração de mensagens personalizadas
+                        utilizando IA generativa.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>Requests</h3>
+
+                    <p>
+                        Comunicação HTTP entre o pipeline
+                        ETL e a API desenvolvida.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>Gmail SMTP</h3>
+
+                    <p>
+                        Serviço utilizado para automatizar
+                        o envio das mensagens por e-mail.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>Pytest</h3>
+
+                    <p>
+                        Execução de testes automatizados
+                        para validar as funcionalidades
+                        e o comportamento do pipeline.
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <h3>Git e GitHub</h3>
+
+                    <p>
+                        Versionamento do código-fonte
+                        e publicação do projeto em
+                        repositório remoto.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         RESULTADOS
+    ========================================== -->
+
+    <section class="website-demo">
+
+        <div class="container">
+
+            <div class="demo-header">
+
+                <small>RESULTADOS · ENTREGA DO PROJETO</small>
+
+                <h2>Resultados alcançados</h2>
+
+                <p>
+                    O desenvolvimento permitiu integrar diferentes
+                    tecnologias em um fluxo automatizado,
+                    demonstrando a aplicação prática de conceitos
+                    de engenharia de dados, integração de sistemas
+                    e inteligência artificial.
+                </p>
+
+                <p>
+                    Entre os principais resultados estão a
+                    automatização das etapas de processamento,
+                    geração de mensagens personalizadas,
+                    persistência das informações, controle
+                    de campanhas e envio de e-mails.
+                </p>
+
+                <p>
+                    O projeto também contempla organização
+                    modular do código, registro de logs,
+                    tratamento de erros e testes automatizados,
+                    contribuindo para a confiabilidade
+                    do processo.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         REPOSITÓRIO
+    ========================================== -->
+
+    <section class="website-demo">
+
+        <div class="container">
+
+            <div class="demo-header">
+
+                <small>CÓDIGO-FONTE · GITHUB</small>
+
+                <h2>Conheça o projeto</h2>
+
+                <p>
+                    O código-fonte, a documentação técnica
+                    e as instruções de execução estão disponíveis
+                    no repositório do GitHub.
+                </p>
+
+                <div class="website-actions">
+
+                    <a
+                        href="https://github.com/ardesouza/pipeline-etl-python-com-ia"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        Acessar repositório no GitHub ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         VOLTAR
+    ========================================== -->
+
+    <section class="project-back">
+
+        <div class="container">
+
+            <a
+                href="../index.html#projetos"
+                class="btn btn-secondary"
+            >
+                ← Voltar para projetos
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =========================================
+     RODAPÉ
+========================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            © <span id="year"></span>
+            Aleksandro Rodrigues. Todos os direitos reservados.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<button id="backToTop" aria-label="Voltar ao topo">↑</button>
+
+<script src="../script.js"></script>
+
+</body>
+</html>
