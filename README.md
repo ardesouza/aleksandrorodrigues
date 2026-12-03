@@ -2,9 +2,9 @@
 
 # Aleksandro Rodrigues | Portfólio Profissional
 
-<p align="center">   <img src="images/banner.png" alt="Aleksandro Rodrigues - Portfólio" width="100%"> </p>
+<!--<p align="center">   <img src="images/banner.png" alt="Aleksandro Rodrigues - Portfólio" width="100%"> </p>-->
 
-<p align="center">Sege Muiot Bem-vindo!</p>
+<p align="center">Sege Muiot Bem-vindo(a)!</p>
 
 Este espaço reúne minha trajetória profissional, conhecimentos, competências e projetos desenvolvidos na área de tecnologia. O objetivo é apresentar minha experiência e compartilhar iniciativas que refletem meu aprendizado e evolução profissional.
 
