@@ -31,8 +31,8 @@ Este espaço reúne minha trajetória profissional, conhecimentos, competências
 ---
 
 <p align="center">
-&#x20; <a href="[https://github.com/ardesouza](https://github.com/ardesouza)">GitHub</a> •
-&#x20; <a href="[https://www.linkedin.com/in/aleksandro-rodrigues/](https://www.linkedin.com/in/aleksandro-rodrigues/)">LinkedIn</a>
+  <a href="[https://github.com/ardesouza](https://github.com/ardesouza)">GitHub</a> •
+  <a href="[https://www.linkedin.com/in/aleksandro-rodrigues/](https://www.linkedin.com/in/aleksandro-rodrigues/)">LinkedIn</a>
 </p>
 
 <p align="center">
