@@ -4,7 +4,7 @@
 
 <p align="center">   <img src="images/banner.png" alt="Aleksandro Rodrigues - Portfólio" width="100%"> </p>
 
-<p align="center">Bem-vindo ao meu portfólio profissional!</p>
+<p align="center">Sege Muiot Bem-vindo!</p>
 
 Este espaço reúne minha trajetória profissional, conhecimentos, competências e projetos desenvolvidos na área de tecnologia. O objetivo é apresentar minha experiência e compartilhar iniciativas que refletem meu aprendizado e evolução profissional.
 
@@ -23,9 +23,9 @@ Este espaço reúne minha trajetória profissional, conhecimentos, competências
 ## 🌐 Acesse o portfólio
 
 <p align="center">
-&#x20; <a href="[https://ardesouza.github.io/aleksandrorodrigues/](https://ardesouza.github.io/aleksandrorodrigues/)">
-&#x20;   <img src="[https://img.shields.io/badge/ACESSAR%20PORTFÓLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/ACESSAR%20PORTFÓLIO-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Acessar portfólio">
-&#x20; </a>
+  <a href="https://ardesouza.github.io/aleksandrorodrigues/">
+    <img src="https://img.shields.io/badge/ACESSAR%20PORTF%C3%93LIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar portfólio">
+  </a>
 </p>
 
 ---
