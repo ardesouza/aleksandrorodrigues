@@ -1,6 +1,6 @@
 
 
-# Aleksandro Rodrigues | Portfólio Profissional
+<h1 align="center"> Aleksandro Rodrigues | Portfólio Profissional</h1>
 
 <!--<p align="center">   <img src="images/banner.png" alt="Aleksandro Rodrigues - Portfólio" width="100%"> </p>-->
 
