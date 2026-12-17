@@ -1,531 +1,209 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <script>
+        (() => {
+            let initialTheme = 'dark';
+            try {
+                if (localStorage.getItem('portfolio-theme') === 'light') {
+                    initialTheme = 'light';
+                }
+            } catch {}
 
+            document.documentElement.dataset.theme = initialTheme;
+            const colorSchemeMeta = document.querySelector('meta[name="color-scheme"]');
+            if (colorSchemeMeta) colorSchemeMeta.content = initialTheme;
+        })();
+    </script>
+    <meta name="theme-color" content="#101216">
     <title>Aleksandro Rodrigues | Analista de Sistemas</title>
-
-    <meta name="description" content="Portfólio profissional de Aleksandro Rodrigues - Analista de Sistemas, SQL Server e TOTVS RM.">
+    <meta name="description" content="Portfólio de Aleksandro Rodrigues, Analista de Sistemas com experiência em ERP/TOTVS RM, SQL Server, Power BI, automação, processos e QA.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aleksandro Rodrigues | Analista de Sistemas">
+    <meta property="og:description" content="Experiência em sistemas corporativos, ERP/TOTVS RM, dados, automação e melhoria de processos.">
+    <meta property="og:locale" content="pt_BR">
     <link rel="stylesheet" href="style.css">
 </head>
+<body class="portfolio-page">
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<body>
-
-<header>
-    <nav>
-        <div class="logo">
-            AR<span>.</span>
-        </div>
-
-        <div class="menu-toggle">☰</div>
-
-        <ul>
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#habilidades">Habilidades</a></li>
-            <li><a href="#projetos">Projetos</a></li>
-            <li><a href="#formacao">Formação</a></li>
-            <li><a href="#contato">Contato</a></li>
-        </ul>
-    </nav>
-</header>
-
-<main>
-
-    <!-- INÍCIO -->
-
-    <section class="hero" id="inicio">
-        <div class="hero-content">
-
-            <div class="hero-small">
-                Olá, eu sou
+    <header class="topbar">
+        <nav class="nav wrap" aria-label="Navegação principal">
+            <a class="brand" href="#inicio" aria-label="Aleksandro Rodrigues, início">AR<b>.</b></a>
+            <button class="menu-toggle mobile-trigger" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navitems">Menu</button>
+            <div class="navitems" id="navitems">
+                <a href="#sobre">Sobre</a>
+                <a href="#experiencia">Experiência</a>
+                <a href="#competencias">Especialidades</a>
+                <a href="#habilidades">Conhecimentos</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#formacao">Formação</a>
+                <a href="#contato">Contato</a>
             </div>
+            <button class="switch theme-toggle" type="button" aria-label="Alternar para o tema claro">
+                <span aria-hidden="true">◐</span><span class="theme-label">Tema claro</span>
+            </button>
+        </nav>
+    </header>
 
-            <h1>
-                Aleksandro<br>
-                <span>Rodrigues.</span>
-            </h1>
-
-            <h2>
-                Analista de Sistemas
-            </h2>
-
-            <p>
-                Profissional de tecnologia com experiência em sistemas ERP, bancos de dados,
-                integrações, automação de processos e soluções voltadas à otimização de negócios.
-            </p>
-
-            <div class="buttons">
-                <a href="#projetos" class="btn btn-primary">
-                    Conheça meu trabalho
-                </a>
-
-                <a href="#contato" class="btn btn-secondary">
-                    Entre em contato
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-
-<section id="sobre">
-
-    <div class="container">
-
-        <div class="section-title">
-            <small>SOBRE MIM</small>
-            <h2>Experiência & Tecnologia</h2>
-        </div>
-
-        <div class="about-grid">
-
-            <!-- TEXTO -->
-            <div class="about-content">
-
-                <p>
-                    Sou Analista de Sistemas com mais de 8 anos de experiência
-                    em gestão, sustentação e evolução de sistemas corporativos,
-                    atuando na conexão entre tecnologia e necessidades do negócio.
-                </p>
-
-                <p>
-                    Ao longo da minha trajetória, desenvolvi experiência em lidar
-                    com diferentes processos e regras de negócio, gestão de dados,
-                    sistemas ERP e suporte técnico-funcional, trabalhando em
-                    conjunto com diferentes áreas da organização.
-                </p>
-
-                <p>
-                    Meu foco está em compreender o problema, identificar
-                    oportunidades de melhoria e transformar necessidades em
-                    soluções mais eficientes, confiáveis e aplicáveis ao dia a dia
-                    do negócio.
-                </p>
-
-            </div>
-
-
-            <!-- FOTO -->
-            <div class="about-photo">
-
-                <div class="about-photo-frame">
-
-                    <img 
-                        src="images/perfilaleksandro.jpeg" 
-                        alt="Aleksandro Rodrigues"
-                    >
-
+    <main id="conteudo" tabindex="-1">
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="wrap">
+                <div class="hero-layout">
+                    <div class="hero-copy">
+                        <p class="kicker"><i aria-hidden="true"></i> Portfólio profissional · Sistemas e dados</p>
+                        <h1 id="hero-title">Aleksandro <span>Rodrigues.</span></h1>
+                        <p class="role">Analista de Sistemas</p>
+                        <p class="intro">Profissional de tecnologia com experiência em sistemas ERP, bancos de dados, integrações, automação de processos e soluções voltadas à otimização de negócios.</p>
+                        <div class="cta">
+                            <a class="btn" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
+                            <a class="btn secondary" href="#contato">Falar comigo <span aria-hidden="true">↓</span></a>
+                        </div>
+                    </div>
+                    <figure class="portrait-stack">
+                        <span class="portrait-label" aria-hidden="true">PERFIL / 01</span>
+                        <div class="portrait-frame">
+                            <img src="images/perfilaleksandro.jpeg" alt="Aleksandro Rodrigues" width="1086" height="1448" fetchpriority="high">
+                        </div>
+                        <figcaption class="node-card"><strong>08+</strong><span>Mais de oito anos em análise e evolução de sistemas</span></figcaption>
+                    </figure>
                 </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-  
-
-   
-<!-- =======================
-    COMPETÊNCIAS
-========================= -->
-
-<section class="competencies" id="competencias">
-
-    <div class="container">
-
-        <div class="section-title">
-            <small>Especialidades</small>
-            <h2>Como posso contribuir</h2>
-            <p>
-                Competências desenvolvidas para transformar problemas,
-                necessidades e processos em soluções mais eficientes.
-            </p>
-        </div>
-
-        <div class="competencies-grid">
-
-            <div class="competency">
-                <span class="competency-number">01</span>
-                <div>
-                    <h3>Análise e Solução</h3>
-                    <p>
-                        Identificação de problemas, análise de cenários
-                        e desenvolvimento de soluções.
-                    </p>
+                <div class="coordinate" aria-label="Áreas de atuação">
+                    <span>SISTEMAS</span><i aria-hidden="true"></i><span>SQL</span><i aria-hidden="true"></i><span>BI</span><i aria-hidden="true"></i><b>PROCESSOS</b>
                 </div>
             </div>
+        </section>
 
-            <div class="competency">
-                <span class="competency-number">02</span>
-                <div>
-                    <h3>Melhoria de Processos</h3>
-                    <p>
-                        Análise de rotinas e identificação de oportunidades
-                        de otimização e melhoria.
-                    </p>
+        <section class="section" id="sobre" aria-labelledby="about-title">
+            <div class="wrap">
+                <div class="head"><span class="num">01 / 06</span><h2 id="about-title">Visão de sistema.<br><em>Entendimento do negócio.</em></h2><span class="caption">Sobre a atuação</span></div>
+                <div class="about">
+                    <div class="about-copy">
+                        <p id="experiencia">Sou Analista de Sistemas com mais de 8 anos de experiência em gestão, sustentação e evolução de sistemas corporativos, atuando na conexão entre tecnologia e necessidades do negócio.</p>
+                        <p>Ao longo da minha trajetória, desenvolvi experiência em lidar com diferentes processos e regras de negócio, gestão de dados, sistemas ERP e suporte técnico-funcional, trabalhando em conjunto com diferentes áreas da organização.</p>
+                        <p>Meu foco está em compreender o problema, identificar oportunidades de melhoria e transformar necessidades em soluções mais eficientes, confiáveis e aplicáveis ao dia a dia do negócio.</p>
+                    </div>
+                    <div class="systems" aria-label="Principais áreas de atuação">
+                        <article class="system primary"><span class="tiny">Sistemas corporativos</span><h3>ERP &amp; processos</h3><p>Análise, administração e sustentação de sistemas corporativos. Experiência com ERP, incluindo TOTVS RM.</p></article>
+                        <article class="system"><span class="tiny">Dados</span><h3>SQL Server</h3><p>Consultas, tratamento e análise de dados corporativos.</p></article>
+                        <article class="system"><span class="tiny">Visualização</span><h3>Power BI</h3><p>Organização e visualização de dados para acompanhamento.</p></article>
+                        <article class="system"><span class="tiny">Eficiência e qualidade</span><h3>Automação &amp; QA</h3><p>Melhoria de processos, testes funcionais e suporte a sistemas.</p></article>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div class="competency">
-                <span class="competency-number">03</span>
-                <div>
-                    <h3>Integração de Sistemas</h3>
-                    <p>
-                        Conexão entre sistemas e automação da troca
-                        de informações.
-                    </p>
+        <section class="section" id="competencias" aria-labelledby="capabilities-title">
+            <div class="wrap">
+                <div class="head"><span class="num">02 / 06</span><h2 id="capabilities-title">Tecnologia em<br><em>movimento.</em></h2><span class="caption">Competências complementares</span></div>
+                <div class="systems capability-grid">
+                    <article class="system primary"><span class="tiny">01 · Sistemas corporativos</span><h3>Análise &amp; evolução</h3><p>Levantamento de requisitos, documentação, administração e sustentação de sistemas ERP, conectando processos e necessidades do negócio. Experiência com TOTVS RM.</p></article>
+                    <article class="system"><span class="tiny">02 · Dados</span><h3>SQL &amp; análise</h3><p>Consultas, joins, subqueries, filtros, tratamento e análise de dados.</p></article>
+                    <article class="system"><span class="tiny">03 · Visualização</span><h3>Power BI</h3><p>Organização, análise e visualização de dados para acompanhamento.</p></article>
+                    <article class="system"><span class="tiny">04 · Eficiência</span><h3>Automação &amp; processos</h3><p>Otimização de rotinas para reduzir atividades manuais, tempo e retrabalho.</p></article>
+                    <article class="system"><span class="tiny">05 · Homologação e qualidade</span><h3>Homologação &amp; QA</h3><p>Planejamento, documentação e execução de testes funcionais manuais na plataforma SwagLabs.</p></article>
+                    <article class="system"><span class="tiny">06 · Operação</span><h3>Integrações &amp; suporte</h3><p>Conexão entre sistemas, documentação funcional e suporte próximo às áreas usuárias.</p></article>
                 </div>
             </div>
+        </section>
 
-            <div class="competency">
-                <span class="competency-number">04</span>
-                <div>
-                    <h3>Dados para Decisão</h3>
-                    <p>
-                        Transformação de dados em informações úteis
-                        para acompanhamento e análise.
-                    </p>
+        <section class="section" id="habilidades" aria-labelledby="skills-title">
+            <div class="wrap">
+                <div class="head"><span class="num">03 / 06</span><h2 id="skills-title">Ferramentas em<br><em>uso cotidiano.</em></h2><span class="caption">Conhecimentos técnicos</span></div>
+                <div class="skill-grid">
+                    <article><span>01 / DADOS</span><h3>SQL, Power BI &amp; relatórios</h3><p>Consultas, joins, subqueries, filtros, tratamento, extração, organização e análise de dados. Organização e visualização de informações para acompanhamento.</p></article>
+                    <article><span>02 / SISTEMAS</span><h3>Sistemas ERP</h3><p>Processos, parametrizações, consultas, relatórios e sustentação do ERP.</p></article>
+                    <article><span>03 / PROCESSOS</span><h3>Integrações &amp; APIs</h3><p>Integração entre sistemas e comunicação automatizada de informações.</p></article>
+                    <article><span>04 / WEB</span><h3>HTML, CSS &amp; JavaScript</h3><p>Desenvolvimento de páginas web modernas e responsivas, com funcionalidades e interações para aplicações web.</p></article>
+                    <article><span>05 / FERRAMENTAS</span><h3>Git &amp; GitHub</h3><p>Versionamento, organização e publicação de projetos.</p></article>
                 </div>
             </div>
+        </section>
 
-            <div class="competency">
-                <span class="competency-number">05</span>
-                <div>
-                    <h3>Automação</h3>
-                    <p>
-                        Otimização de rotinas para reduzir atividades
-                        manuais, tempo e retrabalho.
-                    </p>
+        <section class="section" id="projetos" aria-labelledby="projects-title">
+            <div class="wrap">
+                <div class="head"><span class="num">04 / 06</span><h2 id="projects-title">Projetos em<br><em>operação.</em></h2><span class="caption">Seleção de seis projetos</span></div>
+                <div class="project-grid">
+                    <a class="project" href="projetos/sistemas-ERP.html">
+                        <span class="project-index"><b>01</b> SISTEMAS CORPORATIVOS</span><span class="diagram architecture" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <h3>Sustentação &amp; evolução de sistemas ERP</h3><p>Análise e sustentação de sistemas corporativos, conectando necessidades do negócio e processos, com experiência na plataforma TOTVS RM.</p>
+                        <span class="tagline"><span>ERP</span><span>Processos</span><span>TOTVS RM</span></span><span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="project" href="projetos/projetos-sql.html">
+                        <span class="project-index"><b>02</b> DADOS</span><span class="diagram sql" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                        <h3>SQL aplicado a dados</h3><p>Consultas SQL para extração, tratamento e análise de dados em bancos de dados corporativos.</p>
+                        <span class="tagline"><span>SQL Server</span><span>Análise</span></span><span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="project" href="projetos/pipeline-etl-ia.html">
+                        <span class="project-index"><b>03</b> AUTOMAÇÃO</span><span class="diagram flow" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <h3>Pipeline ETL com Python &amp; IA</h3><p>Pipeline para extração, transformação e enriquecimento de dados com IA generativa, integração de API REST e envio automatizado de e-mails.</p>
+                        <span class="tagline"><span>Python</span><span>ETL</span><span>API REST</span></span><span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="project" href="projetos/qa-swaglabs-testes-funcionais.html">
+                        <span class="project-index"><b>04</b> QUALIDADE</span><span class="diagram qa" aria-hidden="true"><i>✓</i><i></i><i></i></span>
+                        <h3>QA · testes funcionais</h3><p>Planejamento, documentação e execução de testes funcionais manuais na plataforma SwagLabs, com Jira, Zephyr Scale e Confluence.</p>
+                        <span class="tagline"><span>Testes manuais</span><span>BDD</span><span>Jira</span></span><span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="project" href="projetos/integracoes.html">
+                        <span class="project-index"><b>05</b> CONECTIVIDADE</span><span class="diagram flow" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <h3>Integrações</h3><p>Integração e comunicação entre sistemas para automatizar processos e informações.</p>
+                        <span class="tagline"><span>Integrações</span><span>Automação</span></span><span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="project project-web" href="projetos/desenvolvimento-web.html">
+                        <span class="project-index"><b>06</b> DESENVOLVIMENTO</span><span class="project-preview"><img src="images/portal-professor.png" alt="Prévia do Portal do Professor" width="1112" height="924" loading="lazy"></span>
+                        <h3>Desenvolvimento &amp; sustentação web</h3><p>Criação, personalização e sustentação de ambientes web responsivos, utilizando WordPress, HTML, CSS e JavaScript, com foco em design, usabilidade e experiência do usuário.</p>
+                        <span class="tagline"><span>WordPress</span><span>HTML</span><span>CSS</span></span><span class="arrow" aria-hidden="true">↗</span>
+                    </a>
                 </div>
             </div>
+        </section>
 
-            <div class="competency">
-                <span class="competency-number">06</span>
-                <div>
-                    <h3>Sustentação de Sistemas</h3>
-                    <p>
-                        Análise de incidentes, suporte técnico-funcional
-                        e evolução dos sistemas.
-                    </p>
+        <section class="section" id="formacao" aria-labelledby="education-title">
+            <div class="wrap">
+                <div class="head"><span class="num">05 / 06</span><h2 id="education-title">Formação em<br><em>continuidade.</em></h2><span class="caption">Graduação, pós-graduação e cursos</span></div>
+                <div class="edu">
+                    <p class="edu-intro">Repertório que cresce junto com as <em>necessidades da área.</em></p>
+                    <div class="edu-cols">
+                        <div><h3>Formação acadêmica</h3>
+                            <div class="edu-item"><span>2025</span><strong>MBA em Gestão de Projetos</strong><p>UNIFAMMA · Pós-graduação Lato Sensu · 420 horas</p></div>
+                            <div class="edu-item"><span>2025</span><strong>MBA em Gestão de Pessoas</strong><p>UNIFAMMA · Pós-graduação Lato Sensu · 420 horas</p></div>
+                            <div class="edu-item"><span>2015—2018</span><strong>Tecnologia em Análise e Desenvolvimento de Sistemas</strong><p>UniFCV · Graduação · 2.210 horas</p></div>
+                        </div>
+                        <div><h3>Cursos de aperfeiçoamento</h3>
+                            <div class="edu-item"><span>2026</span><strong>Fundamentos de Engenharia de Dados e Machine Learning</strong><p>TOTVS · DIO · 61 horas</p></div>
+                            <div class="edu-item"><span>2025</span><strong>Inteligência Artificial Aplicada a Dados com Copilot</strong><p>Heineken · DIO · 64 horas</p></div>
+                            <div class="edu-item"><span>2024</span><strong>Formação Power BI Analyst</strong><p>DIO · 60 horas</p></div>
+                            <div class="edu-item"><span>2024</span><strong>Formação Scrum Master Certification</strong><p>DIO · 22 horas</p></div>
+                            <div class="edu-item"><span>2024</span><strong>Fundamentos de Inteligência Artificial</strong><p>DIO · 10 horas</p></div>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
 
-        </div>
-
-    </div>
-
-</section>
-
-
-    
-<!-- =======================
-    HABILIDADES 
-========================== -->
-
-<section id="habilidades">
-
-    <div class="container">
-
-        <div class="section-title">
-            <small>Conhecimentos</small>
-            <h2>Minhas habilidades</h2>
-            <p>
-                Tecnologias e conhecimentos técnicos que fazem parte
-                da minha atuação profissional.
-            </p>
-        </div>
-
-        <div class="skills-grid">
-
-            <div class="skill">
-                <h3>SQL</h3>
-                <p>
-                    Consultas, joins, subqueries, filtros,
-                    tratamento e análise de dados.
-                </p>
+        <section class="section contact-section" id="contato" aria-labelledby="contact-title">
+            <div class="wrap">
+                <div class="head"><span class="num">06 / 06</span><h2 id="contact-title">Conexões que<br><em>fazem avançar.</em></h2><span class="caption">Contato</span></div>
+                <div class="contact">
+                    <div class="contact-copy"><h3>Vamos conversar?</h3><p>Estou aberto a conhecer novos projetos, oportunidades e desafios na área de tecnologia.</p>
+                        <div class="contact-actions">
+                            <a class="btn" href="https://wa.me/5544999543906" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/ardesouza" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                            <a href="https://www.linkedin.com/in/aleksandro-rodrigues/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                    <figure class="qr"><img src="images/qrcodewhatsapp.svg" alt="QR Code para iniciar uma conversa pelo WhatsApp" width="180" height="180" loading="lazy"><figcaption>Leia o código para conversar</figcaption></figure>
+                </div>
             </div>
-
-            <div class="skill">
-                <h3>Sistemas ERP</h3>
-                <p>
-                    Processos, parametrizações, consultas,
-                    relatórios e sustentação do ERP.
-                </p>
-            </div>
-
-            <div class="skill">
-                <h3>Power BI</h3>
-                <p>
-                    Organização, análise e visualização
-                    de dados para acompanhamento.
-                </p>
-            </div>
-
-            <div class="skill">
-                <h3>Integrações & APIs</h3>
-                <p>
-                    Integração entre sistemas e comunicação
-                    automatizada de informações.
-                </p>
-            </div>
-
-            <div class="skill">
-                <h3>HTML & CSS</h3>
-                <p>
-                    Desenvolvimento de páginas web
-                    modernas e responsivas.
-                </p>
-            </div>
-
-            <div class="skill">
-                <h3>JavaScript</h3>
-                <p>
-                    Desenvolvimento de funcionalidades
-                    e interações para aplicações web.
-                </p>
-            </div>
-
-            <div class="skill">
-                <h3>Git & GitHub</h3>
-                <p>
-                    Versionamento, organização e publicação
-                    de projetos.
-                </p>
-            </div>
-
-            <div class="skill">
-                <h3>Relatórios & Dados</h3>
-                <p>
-                    Extração, organização e transformação
-                    de dados em informações.
-                </p>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-    <!-- PROJETOS -->
-
-    <section class="projects" id="projetos">
-
-        <div class="container">
-
-            <div class="section-title">
-                <small>Portfólio</small>
-                <h2>Projetos e soluções</h2>
-                <p>
-                    Alguns exemplos de soluções e projetos
-                    que fazem parte da minha atuação profissional.
-                </p>
-            </div>
-
-            <div class="projects-grid">
-
-                <a href="projetos/desenvolvimento-web.html" class="project">
-
-                    <div class="project-icon">🌐</div>
-
-                    <h3>Desenvolvimento & Sustentação Web</h3>
-
-                    <p>
-                        Criação, personalização e sustentação de ambientes web responsivos, 
-                        utilizando WordPress, HTML, CSS e JavaScript, com 
-                        foco em design, usabilidade e experiência do usuário.
-                    </p>
-                    
-                        <span class="project-link">Ver detalhes <span>→</span></span>
-                </a>
-
-                <a href="projetos/projetos-sql.html" class="project">
-
-
-                    <div class="project-icon">🗄️</div>
-
-                    <h3>SQL e dados</h3>
-
-                    <p>
-                        Consultas SQL para extração,
-                        tratamento e análise de dados
-                        em bancos de dados corporativos.
-                    </p>
-
-                        <span class="project-link">Ver detalhes <span>→</span></span>
-
-                </a>
-
-
-                <a href="projetos/sistemas-ERP.html" class="project">
-
-                    <div class="project-icon">⚙️</div>
-
-                    <h3>SISTEMAS ERP</h3>
-
-                    <p>
-                        Atuando na sustentação, análise e 
-                        evolução de sistemas, conectando 
-                        necessidades de negócio, processos 
-                        e tecnologia.
-                    </p>
-
-                        <span class="project-link">Ver detalhes <span>→</span></span>
-
-                </a>
-
-
-                <a href="projetos/integracoes.html" class="project">
-
-                    <div class="project-icon">🔗</div>
-
-                    <h3>Integrações</h3>
-
-                    <p>
-                        Integração e comunicação entre
-                        sistemas para automatizar
-                        processos e informações.
-                    </p>
-
-                        <span class="project-link">Ver detalhes <span>→</span></span>
-
-                </a>
-
-                
-                <a href="projetos/pipeline-etl-ia.html" class="project">
-
-                    <div class="project-icon">🤖</div>
-
-                    <h3>Automação com Python e IA</h3>
-
-                <p>
-                    Desenvolvimento de pipeline ETL para extração,
-                    transformação e enriquecimento de dados com IA
-                    generativa, integração de API REST e envio
-                    automatizado de e-mails.
-                </p>
-
-                    <span class="project-link">Ver detalhes <span>→</span></span>
-
-                </a>
-
-                <a href="projetos/qa-swaglabs-testes-funcionais.html" class="project">
-                <div class="project-icon">🧪</div>
-                <h3>QA — Testes Funcionais Manuais</h3>
-                <p>
-                    Planejamento, documentação e execução de testes
-                    funcionais manuais na plataforma SwagLabs, com
-                    Jira, Zephyr Scale e Confluence.
-                </p>
-                    <span class="project-link">Ver detalhes <span>→</span></span>
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-<!-- FORMAÇÃO -->
-<section class="education" id="formacao">
-
-    <div class="container">
-
-        <div class="section-title">
-            <small>Formação</small>
-            <h2>Formação & Certificações</h2>
-        </div>
-
-        <div class="education-grid">
-
-            <div class="education-card">
-                <ul>
-                    <li><h3>MBA em Gestão de Projetos — UNIFAMMA | Pós-graduação Lato Sensu | 420 horas | 2025.</h3></li>
-                    <li><h3>MBA em Gestão de Pessoas — UNIFAMMA | Pós-graduação Lato Sensu | 420 horas | 2025.</h3></li>
-                    <li><h3>Tecnologia em Análise e Desenvolvimento de Sistemas — UniFCV | Graduação | 2.210 horas | 2015–2018.</h3></li>
-                </ul>
-            </div>
-
-            <div class="education-card certifications">
-            <br>
-                <span><strong>📚 Cursos de Aperfeiçoamento Recentes</strong></span>
-                <br>
-
-                <ul>
-                    <li>TOTVS – Fundamentos de Engenharia de Dados e Machine Learning: DIO | 61 horas | 2026.</li>
-                    <li>Heineken – Inteligência Artificial Aplicada a Dados com Copilot: DIO | 64 horas | 2025.</li>
-                    <li>Formação Power BI Analyst: DIO | 60 horas | 2024.</li>
-                    <li>Formação Scrum Master Certification: DIO | 22 horas | 2024.</li>
-                    <li>Fundamentos de Inteligência Artificial: DIO | 10 horas | 2024.</li>
-                </ul>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-    <!-- CONTATO -->
-
-    <section class="contact" id="contato">
-
-        <div class="container">
-
-            <div class="section-title">
-                <small>Contato</small>
-                <h2>Vamos conversar?</h2>
-            </div>
-
-            <p>
-                Estou sempre aberto a conhecer novos projetos,
-                oportunidades e desafios na área de tecnologia.
-            </p>
-
-            <div class="contact-links">
-
-                <a href="https://wa.me/5544999543906"
-                   target="_blank"
-                   class="btn btn-secondary">
-                    💬 Falar comigo pelo WhatsApp
-                </a>
-                
-            </div>
-            <br>
-            <div class="qrcode">
-                    <img src="images/qrcodewhatsapp.svg" alt="QR Code para WhatsApp" width="180">
-            </div>
-
-        </div>
-
-    </section>
-
-</main>
-
-<!-- =========================================
-         RODAPÉ
-========================================== -->
-
-<footer>
-        <div class="container">
-            <p>
-                © <span id="year"></span>
-                Aleksandro Rodrigues. Todos os direitos reservados.
-            </p>
-        </div>
-    </footer>
-
-<button id="backToTop" aria-label="Voltar ao topo">↑</button>
-<script src="script.js"></script>
+        </section>
+    </main>
+
+    <footer><div class="wrap"><a class="brand" href="#inicio">AR<b>.</b></a><span>© <span id="year"></span> Aleksandro Rodrigues. Todos os direitos reservados.</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
+    <button id="backToTop" type="button" aria-label="Voltar ao topo">↑</button>
+    <script src="script.js"></script>
 </body>
 </html>
