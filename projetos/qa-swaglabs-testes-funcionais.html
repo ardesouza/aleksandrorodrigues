@@ -1,33 +1,48 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QA SwagLabs — Testes Funcionais Manuais | Aleksandro Rodrigues</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%23101216%27/%3E%3Ctext x=%276%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27bold%27 font-size=%2726%27 fill=%27%23E8ECF3%27%3EAR.%3C/text%3E%3C/svg%3E">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#101216">
+    <script>
+        (() => {
+            let theme = 'dark';
+            try { if (localStorage.getItem('portfolio-theme') === 'light') theme = 'light'; } catch {}
+            document.documentElement.dataset.theme = theme;
+            document.querySelector('meta[name="color-scheme"]').content = theme;
+        })();
+    </script>
+<title>QA SwagLabs — Testes Funcionais Manuais | Aleksandro Rodrigues</title>
     <meta
         name="description"
         content="Projeto de Quality Assurance (QA) com planejamento, documentação e execução de testes funcionais manuais na plataforma SwagLabs, com Jira, Zephyr Scale e Confluence."
     >
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project-detail.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <div class="logo">
-                AR<span>.</span>
-            </div>
-            <div class="menu-toggle">☰</div>
-            <ul>
-                <li><a href="../index.html#inicio">Início</a></li>
-                <li><a href="../index.html#sobre">Sobre</a></li>
-                <li><a href="../index.html#habilidades">Habilidades</a></li>
-                <li><a href="../index.html#projetos">Projetos</a></li>
-                <li><a href="../index.html#formacao">Formação</a></li>
-                <li><a href="../index.html#contato">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
+<body class="project-page" id="inicio">
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <a class="project-skip" href="#conteudo-projeto">Pular para o conteúdo</a>
+<header class="project-header">
+    <nav class="project-nav" aria-label="Navegação principal">
+        <a class="project-brand" href="../index.html#inicio" aria-label="Aleksandro Rodrigues, início">AR<b>.</b></a>
+        <button class="menu-toggle project-menu" type="button" aria-expanded="false" aria-controls="project-navlinks" aria-label="Abrir menu de navegação">Menu</button>
+        <div class="project-navlinks" id="project-navlinks">
+            <a href="../index.html#sobre">Sobre</a>
+            <a href="../index.html#experiencia">Experiência</a>
+            <a href="../index.html#competencias">Especialidades</a>
+            <a href="../index.html#habilidades">Conhecimentos</a>
+            <a href="../index.html#projetos">Projetos</a>
+            <a href="../index.html#formacao">Formação</a>
+            <a href="../index.html#contato">Contato</a>
+        </div>
+        <button class="project-theme theme-toggle" type="button" aria-label="Alternar para o tema claro"><span aria-hidden="true">◐</span><span class="theme-label">Tema claro</span></button>
+    </nav>
+</header>
+    <main id="conteudo-projeto" tabindex="-1">
         <!-- APRESENTAÇÃO -->
         <section class="project-detail-hero">
             <div class="container">
@@ -47,10 +62,23 @@
                     </div>
                 </div>
             </div>
-        </section>
+
+        <details class="project-contents">
+            <summary>Nesta página</summary>
+            <ul>
+            <li><a href="#secao-01">Sobre o projeto</a></li>
+            <li><a href="#secao-02">Escopo dos testes</a></li>
+            <li><a href="#secao-03">Planejamento e execução</a></li>
+            <li><a href="#secao-04">Resultados alcançados</a></li>
+            <li><a href="#secao-05">Documentação e artefatos</a></li>
+            <li><a href="#secao-06">Recursos utilizados</a></li>
+            <li><a href="#secao-07">Conheça o projeto</a></li>
+            </ul>
+        </details>
+    </section>
 
         <!-- SOBRE O PROJETO -->
-        <section class="website-demo">
+        <section class="website-demo" id="secao-01">
             <div class="container">
                 <div class="demo-header">
                     <small>VISÃO GERAL · OBJETIVO</small>
@@ -63,7 +91,7 @@
         </section>
 
         <!-- ESCOPO DOS TESTES -->
-        <section class="website-demo">
+        <section class="website-demo" id="secao-02">
             <div class="container">
                 <div class="demo-header">
                     <small>ESCOPO · CASOS DE TESTE</small>
@@ -92,7 +120,7 @@
         </section>
 
         <!-- PLANEJAMENTO E EXECUÇÃO -->
-        <section class="website-demo">
+        <section class="website-demo" id="secao-03">
             <div class="container">
                 <div class="demo-header">
                     <small>PLANEJAMENTO · EXECUÇÃO</small>
@@ -117,7 +145,7 @@
         </section>
 
         <!-- RESULTADOS -->
-        <section class="website-demo">
+        <section class="website-demo" id="secao-04">
             <div class="container">
                 <div class="demo-header">
                     <small>RESULTADOS · ENTREGA DO PROJETO</small>
@@ -129,7 +157,7 @@
         </section>
 
         <!-- DOCUMENTAÇÃO E ARTEFATOS -->
-        <section class="website-demo">
+        <section class="website-demo" id="secao-05">
             <div class="container">
                 <div class="demo-header">
                     <small>DOCUMENTAÇÃO · ARTEFATOS</small>
@@ -140,7 +168,7 @@
         </section>
 
         <!-- RECURSOS UTILIZADOS -->
-        <section>
+        <section id="secao-06">
             <div class="container">
                 <div class="section-title">
                     <small>TECNOLOGIAS E FERRAMENTAS</small>
@@ -176,7 +204,7 @@
         </section>
 
         <!-- CONHEÇA O PROJETO -->
-        <section class="website-demo">
+        <section class="website-demo" id="secao-07">
             <div class="container">
                 <div class="demo-header">
                     <small>CÓDIGO-FONTE · GITHUB</small>
@@ -195,11 +223,14 @@
         </section>
     </main>
     <footer>
-        <div class="container">
+        <div class="wrap">
+            <a class="brand" href="../index.html" aria-label="Aleksandro Rodrigues, início">AR<b>.</b></a>
             <p>© <span id="year"></span> Aleksandro Rodrigues. Todos os direitos reservados.</p>
+            <a href="#inicio">Voltar ao início ↑</a>
         </div>
     </footer>
     <button id="backToTop" aria-label="Voltar ao topo">↑</button>
     <script src="../script.js"></script>
+    <script src="../project-detail.js"></script>
 </body>
 </html>
